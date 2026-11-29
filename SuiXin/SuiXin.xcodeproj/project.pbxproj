@@ -1,0 +1,313 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		A01000000000000000000019 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A0100000000000000000000F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A01000000000000000000007;
+			remoteInfo = SuiXin;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		A01000000000000000000003 /* SuiXin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = SuiXin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A01000000000000000000004 /* SuiXinUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = SuiXinUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		A01000000000000000000001 /* SuiXin */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = SuiXin; sourceTree = "<group>"; };
+		A01000000000000000000002 /* SuiXinUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = SuiXinUITests; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A01000000000000000000009 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A0100000000000000000000D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A01000000000000000000005 = {
+			isa = PBXGroup;
+			children = (
+				A01000000000000000000001 /* SuiXin */,
+				A01000000000000000000002 /* SuiXinUITests */,
+				A01000000000000000000006 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A01000000000000000000006 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A01000000000000000000003 /* SuiXin.app */,
+				A01000000000000000000004 /* SuiXinUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A01000000000000000000007 /* SuiXin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A01000000000000000000010 /* Build configuration list for PBXNativeTarget "SuiXin" */;
+			buildPhases = (
+				A01000000000000000000008 /* Sources */,
+				A01000000000000000000009 /* Frameworks */,
+				A0100000000000000000000A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A01000000000000000000001 /* SuiXin */,
+			);
+			name = SuiXin;
+			productName = SuiXin;
+			productReference = A01000000000000000000003 /* SuiXin.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A0100000000000000000000B /* SuiXinUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A01000000000000000000011 /* Build configuration list for PBXNativeTarget "SuiXinUITests" */;
+			buildPhases = (
+				A0100000000000000000000C /* Sources */,
+				A0100000000000000000000D /* Frameworks */,
+				A0100000000000000000000E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A01000000000000000000018 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				A01000000000000000000002 /* SuiXinUITests */,
+			);
+			name = SuiXinUITests;
+			productName = SuiXinUITests;
+			productReference = A01000000000000000000004 /* SuiXinUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A0100000000000000000000F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					A01000000000000000000007 = {
+						CreatedOnToolsVersion = 27.2;
+					};
+					A0100000000000000000000B = {
+						CreatedOnToolsVersion = 27.2;
+						TestTargetID = A01000000000000000000007;
+					};
+				};
+			};
+			buildConfigurationList = A01000000000000000000012 /* Build configuration list for PBXProject "SuiXin" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = A01000000000000000000005;
+			productRefGroup = A01000000000000000000006 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A01000000000000000000007 /* SuiXin */,
+				A0100000000000000000000B /* SuiXinUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A0100000000000000000000A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A0100000000000000000000E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A01000000000000000000008 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A0100000000000000000000C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A01000000000000000000018 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A01000000000000000000007 /* SuiXin */;
+			targetProxy = A01000000000000000000019 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A01000000000000000000013 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "随心";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "随心使用麦克风把你说的想法转成文字。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.suixin.ideas;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		A01000000000000000000014 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "随心";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "随心使用麦克风把你说的想法转成文字。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.suixin.ideas;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		A01000000000000000000015 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.suixin.ideas.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = SuiXin;
+			};
+			name = Debug;
+		};
+		A01000000000000000000016 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.suixin.ideas.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = SuiXin;
+			};
+			name = Release;
+		};
+		A01000000000000000000017 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A0100000000000000000001A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A01000000000000000000010 /* Build configuration list for PBXNativeTarget "SuiXin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A01000000000000000000013 /* Debug */,
+				A01000000000000000000014 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A01000000000000000000011 /* Build configuration list for PBXNativeTarget "SuiXinUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A01000000000000000000015 /* Debug */,
+				A01000000000000000000016 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A01000000000000000000012 /* Build configuration list for PBXProject "SuiXin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A01000000000000000000017 /* Debug */,
+				A0100000000000000000001A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A0100000000000000000000F /* Project object */;
+}
